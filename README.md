@@ -1,2 +1,2 @@
 # Git Mastery
-Learning Git
+Learning Git & Github
